@@ -6,13 +6,13 @@
 Summary:	Simple SSH tunnel library
 Summary(pl.UTF-8):	Prosta biblioteka tunelowania SSH
 Name:		libsshtunnel
-Version:	0.2.0
+Version:	0.5.0
 Release:	1
 License:	BSD
 Group:		Libraries
 #Source0Download: https://github.com/bk138/libsshtunnel/releases
 Source0:	https://github.com/bk138/libsshtunnel/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	487db8260166868f7de42169fd3a6c19
+# Source0-md5:	98682cdc3ad2d6d3bdc87965ded0d48a
 Patch0:		%{name}-libdir.patch
 URL:		https://github.com/bk138/libsshtunnel/
 BuildRequires:	cmake >= 3.10
