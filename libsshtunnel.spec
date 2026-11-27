@@ -1,8 +1,3 @@
-#
-# Conditional build:
-%bcond_without	apidocs		# API documentation
-%bcond_without	static_libs	# static libraries
-#
 Summary:	Simple SSH tunnel library
 Summary(pl.UTF-8):	Prosta biblioteka tunelowania SSH
 Name:		libsshtunnel
@@ -32,7 +27,7 @@ aplikacji sieciowej łączyć się z hostem działającym za serwerem SSH.
 Summary:	Header file for libsshtunnel library
 Summary(pl.UTF-8):	Plik nagłówkowy biblioteki libsshtunnel
 Group:		Development/Libraries
-Requires:	%{name} = %{version}-%{release}
+Requires:	%{name}%{?_isa} = %{version}-%{release}
 
 %description devel
 Header file for libsshtunnel library.
@@ -66,7 +61,7 @@ rm -rf $RPM_BUILD_ROOT
 %files
 %defattr(644,root,root,755)
 %doc COPYING README.md
-%attr(755,root,root) %{_libdir}/libsshtunnel.so
+%{_libdir}/libsshtunnel.so
 
 %files devel
 %defattr(644,root,root,755)
